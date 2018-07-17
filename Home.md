@@ -1,4 +1,4 @@
-AutoBacktester - What it does and why it exists
+**AutoBacktester - What it does and why it exists**
 
 Tired of endlessly backtesting your trading scripts? Have you ever wondered what strategies you could create if you only had a way to bring backtested data to a spreadsheet?
 
