@@ -1,5 +1,5 @@
 **We only accept payments in bitcoin at this time.**
-* Lifetime license: .04 BTC
+* Lifetime license: .05 BTC
 
 Please send bitcoin to this address.
 
