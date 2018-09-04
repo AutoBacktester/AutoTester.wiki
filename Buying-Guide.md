@@ -2,9 +2,8 @@
 * Lifetime license: .05 BTC
 
 Please send bitcoin to the following address.
-* BTC: 1DCCoYKxAk9QdTDkBzQ355st7n57n3bTR2
 
-
+BTC: 1DCCoYKxAk9QdTDkBzQ355st7n57n3bTR2
  * Note: You will need the transaction ID in order to fill out the form below
 
 
