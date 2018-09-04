@@ -6,7 +6,7 @@
 * Premium TradingView account (so that you can define custom intervals) 
   * Without a premium subscription, you will only be able to use the default intervals provided by TradingView.
 
-Instructions
+## Instructions
 
 **Basic Setup**
 
