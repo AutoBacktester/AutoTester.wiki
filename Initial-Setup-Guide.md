@@ -1,9 +1,9 @@
 **Requirements**
 
-* Access to tradingview script that supports backtesting
+* Access to a tradingview script that supports backtesting (we will compile a list soon)
 
 **Nice to Have**
-* Premium TradingView account (so you can define custom intervals)
+* Premium TradingView account (so that you can define custom intervals)
 **  Without a premium subscription, you will only be able to use the default intervals provided by TradingView.
 
 Instructions
