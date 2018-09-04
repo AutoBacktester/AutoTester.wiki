@@ -2,6 +2,7 @@
 * Lifetime license: .05 BTC
 
 Please send bitcoin to this address.
+ * Note: You will need the transaction ID in order to fill out the form below
 
 
 Once you made the payment in bitcoin, [please fill out this form](https://goo.gl/forms/TABXHW7wjwh4rSuH2) so that we can verify payment and grant you access. 
