@@ -3,11 +3,11 @@
 1. In the menu bar, select “configuration
 1. Ensure that each variable that you want to record is checked (we recommend leaving all checked)
 1. Define your Exchange (BINANCE, NYSE, POLONIEX etc) 
-1. List the currency pairs you want to backtest in the format given below (it is important that you press Enter after each currency pair)
+1. List the currency pairs you want to backtest in the format given below (it is important that you press Enter after each currency pair, alternatively, you can copy/paste the pairs you desire from a spreadsheet)
    1. XXXBTC
    1. YYYBTC
    1. ZZZBTC
-1. Next, list the intervals you would like to scan, in the format given below (it is important that you press Enter after each interval)
+1. Next, list the intervals you would like to scan, in the format given below (it is important that you press Enter after each interval, alternatively, you can copy/paste the intervals you desire from a spreadsheet)
    1. 1
    1. 2
    1. 3
