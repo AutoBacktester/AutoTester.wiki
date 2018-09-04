@@ -1,4 +1,4 @@
-Here is the link to the [https://docs.google.com/spreadsheets/d/1t-0tcfYZd_gwEirtxW4vHrRx0yYTy508J3gvYee7dlI/edit?usp=sharing](Spreadsheet Template). 
+Here is the link to the [Spreadsheet Template](https://docs.google.com/spreadsheets/d/1t-0tcfYZd_gwEirtxW4vHrRx0yYTy508J3gvYee7dlI/edit?usp=sharing)
 
 In order to use this template, you will need to make a copy of it. You can do this by going to File>Make a Copy.
 
