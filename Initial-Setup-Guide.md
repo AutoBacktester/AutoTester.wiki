@@ -11,6 +11,8 @@
 **Basic Setup**
 
 1. Install AutoTester program, you can download it here
+   * [Windows](https://drive.google.com/open?id=1lqOEsouHKYJY7djNNDcwxvKh3zDi8qmt)
+   * [Mac](https://drive.google.com/open?id=1eTlrhdQHk7DRHsZAwV4A96yCfe9huLc1)
 1. Run AutoTester
 1. When asked, enter your email as well as the license key that we send you.
 1. Log into Trading View
