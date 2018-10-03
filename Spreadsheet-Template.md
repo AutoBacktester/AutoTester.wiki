@@ -10,5 +10,5 @@ How to use this template
 ![screen shot 2018-09-04 at 1 14 47 pm](https://user-images.githubusercontent.com/41340785/45043803-9d697900-b044-11e8-9302-27ba19323ce8.png)
 * Once the information is correctly copied to the import sheet, navigate to the page named "Formatted"
 * Here, you will see some new metrics based on the data that you imported, along with custom formatting which will allow you to quickly compare how your strategy interacts with the given coin pair and interval. 
-* Please watch [my video](https://www.youtube.com/watch?v=y-0p1dSwJkA&feature=youtu.be)on how you can use this spreadsheet, once you get used to it you will be able to refine thousands of data points into an actionable trading strategy in a matter of minutes. 
+* Please watch [my video](https://www.youtube.com/watch?v=y-0p1dSwJkA&feature=youtu.be) on how you can use this spreadsheet, once you get used to it you will be able to refine thousands of data points into an actionable trading strategy in a matter of minutes. 
 
