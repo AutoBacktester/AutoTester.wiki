@@ -16,6 +16,7 @@
    1. 120
 1. Finally, select where you would like to save the CSV once the scan is complete
 1. Save your preferences
+1. Once your preferences are saved, make sure that the "Strategy Tester" tab in tradingview is open, if it is minimized then the scan won't work. 
 1. Once you want to start the scan, simply select the “Capture” option in the menu bar
 1. AutoTester will start scanning each currency and interval you listed, once it is done you will be notified
 1. Once the scan is complete, a CSV will be saved. You can use the [Spreadsheet Template](https://github.com/AutoBacktester/AutoTester/wiki/Spreadsheet-Template) we provide to help you find an optimal strategy, or, you can use this data on your own. 
